@@ -1,6 +1,6 @@
 import os
 
-TEXT = "'Just sleep on it,' my uncle said, so I napped through the only exam that decided my scholarship."
+TEXT = "'Treat yourself, you deserve it,' said my cousin, three credit cards before the debt collector agreed."
 
 
 def main() -> None:
